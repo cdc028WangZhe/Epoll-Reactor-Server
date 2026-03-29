@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Wz 的计算服务器</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; line-height: 1.6; }
+        .calc-box { 
+            background: #f4f4f4; 
+            padding: 20px; 
+            border-radius: 8px; 
+            max-width: 400px; 
+            border: 1px solid #ddd;
+        }
+        input, select { margin: 5px 0; padding: 8px; }
+        button { padding: 10px 20px; background-color: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>这是 Wz 的服务器</h1>
+    <p>状态：服务器运行正常，支持动态计算逻辑。</p>
+
+    <div class="calc-box">
+        <h3>在线简易计算器</h3>
+        <form action="/calc" method="POST">
+            <input type="number" name="a" placeholder="输入数字 a" required>
+            <br>
+            <select name="op">
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="*">*</option>
+                <option value="/">/</option>
+            </select>
+            <br>
+            <input type="number" name="b" placeholder="输入数字 b" required>
+            <br><br>
+            <button type="submit">开始计算</button>
+        </form>
+    </div>
+
+    <hr>
+    <div>
+        <img src="/images/dan.png" alt="我的图片" style="max-width: 500px; height: auto;">
+    </div>
+
+    <p>测试多级目录：<a href="/a/b/c.html">点击跳转到 c.html</a></p>
+</body>
+</html>
